@@ -157,3 +157,9 @@ Other reusable motion already in the theme (`frontend/src/assets/main.css`):
     │   └── locales/            i18n strings (en / es)
     └── README.md
 ```
+
+---
+
+<a href="https://github.com/AlexDeveloperUwU#ai-usage"><img src="https://raw.githubusercontent.com/AlexDeveloperUwU/alexdeveloperuwu/main/assets/ai/consulting.svg" alt="AI usage: Consulting" width="360"/></a>
+
+AI answered questions or helped plan. Everything built is mine.
